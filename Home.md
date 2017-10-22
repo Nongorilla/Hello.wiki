@@ -68,7 +68,8 @@ Each and every repair must be confirmed before attempted. The following issues m
 
 In this session, `/R` is specified to repair files:
 ---
-``` 
+```
+
 N:\Vid>mediags /R /g:detail /h:filemd5 .
 
 N:\Vid\
