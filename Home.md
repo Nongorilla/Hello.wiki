@@ -64,11 +64,10 @@ Each and every repair must be confirmed before attempted. The following issues m
 3. End-of-file watermarks on AVI, MP4 and MKV files. This is bogus data that can be removed without harm.
 4. Incorrect file extensions.
 
-#### Example console session
+#### session
 
 In this session, `/R` is specified to repair files:
 
----
 ```
 N:\Vid>mediags /R /g:detail /h:filemd5 .
 
@@ -90,10 +89,10 @@ Diagnostics:
 Rename to extension of .avi? y
 Repair successful!
 ```
----
+
 Mediags can be used as an EAC log checker that performs a subset of the comprehensive checks performed by UberFLAC.
 To include validation of the EAC log hash, specify `/h:webcheck` as seen here:
----
+
 ```
 T:\FLAC>mediags /g:verbose /h:webcheck /f:*.log .
 T:\FLAC\Ministry - 1995 - Filth Pig\
