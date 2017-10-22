@@ -67,7 +67,8 @@ Each and every repair must be confirmed before attempted. The following issues m
 #### Example session
 
 In this session, `/R` is specified to repair files:
---- 
+---
+
 ```
 N:\Vid>mediags /R /g:detail /h:filemd5 .
 
