@@ -64,10 +64,9 @@ Each and every repair must be confirmed before attempted. The following issues m
 3. End-of-file watermarks on AVI, MP4 and MKV files. This is bogus data that can be removed without harm.
 4. Incorrect file extensions.
 
-#### Example console session
+#### Example session
 
 In this session, `/R` is specified to repair files:
-
 ---
 
 ```
