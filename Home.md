@@ -96,6 +96,7 @@ Repair successful!
 Mediags can be used as an EAC log checker that performs a subset of the comprehensive checks performed by UberFLAC.
 To include validation of the EAC log hash, specify `/h:webcheck` as seen here:
 
+---
 ```
 T:\FLAC>mediags /g:verbose /h:webcheck /f:*.log .
 T:\FLAC\Ministry - 1995 - Filth Pig\
